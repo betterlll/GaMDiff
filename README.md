@@ -2,16 +2,19 @@
 GaMDiff: Look-Standardized Gamma Diffusion for SAR Image Despeckling
 This repository accompanies the paper:
 GaMDiff: Multi-Look SAR Image Despeckling via Look-Standardized Gamma Diffusion and Local-to-Nonlocal Structure Modeling
+
 👥 Authors
 Wenfei Zhang, Yongxiang Yao*, Peihao Wu, Ruipeng Zhao, Bohan Sun, Yi Wan, Yongjun Zhang*
 School of Remote Sensing and Information Engineering, Wuhan University, Wuhan 430079, China
 📧 Corresponding authors
 Yongxiang Yao: yaoyongxiang@whu.edu.cn
 Yongjun Zhang: zhangyj@whu.edu.cn
+
 📌 Overview
 Speckle in synthetic aperture radar (SAR) intensity images is multiplicative and signal-dependent. Its statistical properties vary with the number of looks, while its local fluctuations can obscure edges, narrow boundaries, and strong scattering structures.
 We propose GaMDiff, a SAR image despeckling framework that combines look-standardized Gamma diffusion with local-to-nonlocal structure modeling.
 GaMDiff predicts the logarithmic restoration gain and normalizes it using look-dependent theoretical moments. A centered Gamma forward process and a Beta-based reverse update organize progressive recovery. A shared restoration backbone combines local intensity differences, regional context, and nonlocal feature interactions to recover image structure.
+
 ✨ Key Contributions
 1️⃣ Look-Standardized Gamma Diffusion
 •	Defines the restoration target as the logarithmic gain between clean and observed intensities.
@@ -24,9 +27,11 @@ GaMDiff predicts the logarithmic restoration gain and normalizes it using look-d
 •	Combines windowed Mamba and attention to model regional structural relationships.
 •	Uses adaptive nonlocal feature routing to connect spatially separated, similar features.
 •	Shares network parameters across reverse steps.
+
 🎯 Observation-Guided Recovery and Progressive Training
 A fixed observation reference guides bounded state corrections during recovery. Training combines forward-process states, independent terminal initialization, and progressively introduced model-generated trajectories.
 The recovered log-gain is converted to image intensity through multiplicative reconstruction, followed by bounded detail compensation.
+
 🗂️ Evaluation Data
 🧪 Simulated Multiplicative Speckle
 •	300 reference images
